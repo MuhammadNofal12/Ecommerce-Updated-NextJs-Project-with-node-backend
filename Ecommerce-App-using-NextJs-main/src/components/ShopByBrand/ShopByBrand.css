@@ -1,0 +1,447 @@
+/*=====================================================
+SHOP BY BRAND
+=====================================================*/
+
+.shop-brand {
+  padding: 50px 0 70px;
+}
+
+/*=====================================================
+Heading
+=====================================================*/
+
+.sb-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+  margin-bottom: 55px;
+}
+
+.sb-heading::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  border-bottom: 1px solid #ededed;
+}
+
+.sb-title {
+  display: flex;
+  align-items: center;
+  background: #fff;
+  padding-right: 30px;
+  position: relative;
+  z-index: 2;
+}
+
+.sb-title img {
+  width: 36px;
+  height: auto;
+}
+
+.sb-title h2 {
+  margin: 0 0 0 18px;
+  font-size: 20px;
+  font-weight: 700;
+  color: #222;
+}
+
+.sb-more {
+  position: relative;
+  z-index: 2;
+
+  width: 200px;
+  height: 56px;
+
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+
+  background: #fff;
+  border: 1px solid #ececec;
+  border-radius: 999px;
+
+  color: #777;
+  font-size: 16px;
+  font-weight: 500;
+
+  transition: 0.3s;
+}
+
+.sb-more:hover {
+  background: #000;
+  color: #fff;
+  text-decoration: none;
+}
+
+/*=====================================================
+Brand Logos
+=====================================================*/
+
+.brand-logos {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 30px;
+  align-items: center;
+  margin-bottom: 60px;
+}
+
+.brand-logo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+.brand-logo img {
+  width: auto;
+  max-width: 100%;
+  opacity: 0.22;
+  transition: 0.35s;
+}
+
+.brand-logo:hover img {
+  opacity: 1;
+  transform: scale(1.05);
+}
+
+/*=====================================================
+Bottom Layout
+=====================================================*/
+
+.brand-content {
+  display: grid;
+  grid-template-columns: 340px 1fr;
+  gap: 35px;
+  align-items: start;
+}
+
+/*=====================================================
+Left Brand Card
+=====================================================*/
+
+.brand-info-card {
+  border: 2px solid #f0f0f0;
+  border-radius: 12px;
+
+  text-align: center;
+
+  padding: 90px 30px;
+
+  height: 100%;
+}
+
+.brand-info-card img {
+  display: block;
+  margin: 0 auto 45px;
+}
+
+.brand-info-card p {
+  color: #666;
+  line-height: 1.75;
+
+  margin-bottom: 45px;
+}
+
+.brand-btn {
+  width: 205px;
+  height: 52px;
+
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+
+  border-radius: 999px;
+
+  color: #fff;
+  font-weight: 500;
+
+  background: linear-gradient(120deg, #c26af5, #54f0ff);
+
+  transition: 0.3s;
+}
+
+.brand-btn:hover {
+  color: #fff;
+  text-decoration: none;
+
+  box-shadow: 0 6px 22px rgba(194, 106, 245, 0.35);
+}
+
+/*=====================================================
+Products Grid
+=====================================================*/
+
+.brand-products {
+  display: grid;
+
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+
+  gap: 30px;
+
+  align-content: start;
+}
+
+/*=====================================================
+Brand Card
+=====================================================*/
+
+.brand-card {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 28px;
+
+  padding: 30px;
+
+  border: 1px solid #f0f0f0;
+  border-radius: 10px;
+
+  background: #fff;
+
+  overflow: visible;
+
+  transition: all 0.35s ease;
+}
+
+.brand-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border: 1px solid #f0f0f0;
+  border-radius: 10px;
+  box-shadow: 0 3px 24px rgba(0, 0, 0, 0.08);
+
+  opacity: 0;
+  transform: rotateX(45deg);
+  transform-origin: center bottom;
+
+  transition: 0.35s;
+
+  z-index: -1;
+}
+
+.brand-card:hover::after {
+  opacity: 1;
+  transform: rotateX(0deg);
+}
+
+.brand-card:hover {
+  border-color: transparent;
+}
+
+.brand-card-image {
+  flex-shrink: 0;
+}
+
+.brand-card-image img {
+  width: 140px;
+  height: auto;
+  object-fit: contain;
+}
+
+.brand-card-content {
+  flex: 1;
+}
+
+.brand-card-category {
+  font-size: 12px;
+  color: #999;
+  margin-bottom: 8px;
+}
+
+.brand-card-title {
+  font-size: 15px;
+  font-weight: 600;
+  color: #222;
+  margin-bottom: 16px;
+  line-height: 1.5;
+}
+
+.brand-card-title a {
+  color: #222;
+  transition: 0.3s;
+}
+
+.brand-card-title a:hover {
+  color: #666;
+}
+
+.brand-card-bottom {
+  display: flex;
+  flex-direction: column;
+}
+
+.brand-card-price {
+  font-size: 20px;
+  font-weight: 500;
+  color: #666;
+}
+
+.brand-card-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  margin-top: 16px;
+}
+
+.brand-card-view {
+  width: 42px;
+  height: 42px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  border-radius: 50%;
+
+  color: #9c9c9c;
+
+  transition: 0.3s;
+}
+
+.brand-card-view:hover {
+  color: #000;
+}
+
+/*=====================================================
+Hover Button Group
+=====================================================*/
+
+.brand-card-buttons {
+  position: absolute;
+
+  left: -1px;
+  right: -1px;
+  bottom: -18px;
+
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+
+  height: 62px;
+
+  background: #fff;
+
+  border-left: 1px solid #f0f0f0;
+  border-right: 1px solid #f0f0f0;
+  border-bottom: 1px solid #f0f0f0;
+
+  border-radius: 0 0 10px 10px;
+
+  opacity: 0;
+  visibility: hidden;
+
+  transition: 0.35s;
+
+  z-index: 10;
+}
+
+.brand-card:hover .brand-card-buttons {
+  opacity: 1;
+  visibility: visible;
+  bottom: -60px;
+}
+
+.brand-card-btn {
+  width: 33.33%;
+  height: 100%;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  color: #888;
+
+  transition: 0.3s;
+}
+
+.brand-card-btn:hover {
+  color: #000;
+}
+
+/*=====================================================
+Icons
+=====================================================*/
+
+.brand-card-view svg,
+.brand-card-btn svg {
+  font-size: 18px;
+  stroke-width: 1.6;
+}
+
+/*=====================================================
+Responsive
+=====================================================*/
+
+@media (max-width: 1200px) {
+  .brand-logos {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .brand-content {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .sb-heading {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .brand-logos {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .brand-products {
+    grid-template-columns: 1fr;
+  }
+
+  .brand-card {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .brand-card-image img {
+    width: 160px;
+  }
+
+  .brand-card-buttons {
+    position: static;
+
+    opacity: 1;
+    visibility: visible;
+
+    margin-top: 20px;
+
+    border: 0;
+
+    height: 55px;
+  }
+}
+
+@media (max-width: 480px) {
+  .brand-logos {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .sb-title h2 {
+    font-size: 22px;
+  }
+
+  .sb-more {
+    width: 170px;
+    height: 48px;
+
+    font-size: 14px;
+  }
+
+  .brand-card {
+    padding: 22px;
+  }
+}

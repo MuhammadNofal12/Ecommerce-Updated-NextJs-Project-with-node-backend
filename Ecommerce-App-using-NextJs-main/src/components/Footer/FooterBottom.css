@@ -1,0 +1,95 @@
+/*=====================================================
+  FOOTER BOTTOM
+======================================================*/
+
+.f-bottom {
+  padding: 16px 0;
+
+  background: #272727;
+}
+
+@media (min-width: 1025px) {
+  .f-bottom {
+    padding: 28px 0;
+  }
+}
+
+/*=====================================================
+  ROW
+======================================================*/
+
+.footer-bottom-row {
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+}
+
+/*=====================================================
+  COPYRIGHT
+======================================================*/
+
+.f-copyright span {
+  color: #6d6d6d;
+
+  font-size: 12px;
+}
+
+/*=====================================================
+  PAYMENT
+======================================================*/
+
+.f-payment {
+  display: flex;
+
+  justify-content: flex-end;
+
+  align-items: center;
+}
+
+.f-payment a {
+  margin-left: 10px;
+
+  display: block;
+}
+
+@media (min-width: 1025px) {
+  .f-payment a {
+    margin-left: 24px;
+  }
+}
+
+.f-payment img {
+  width: 46px;
+
+  height: 46px;
+
+  display: block;
+}
+
+/*=====================================================
+  RESPONSIVE
+======================================================*/
+
+@media (max-width: 767px) {
+  .footer-bottom-row {
+    flex-direction: column;
+
+    gap: 20px;
+
+    text-align: center;
+  }
+
+  .f-payment {
+    justify-content: center;
+
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 480px) {
+  .f-payment a {
+    margin-left: 10px;
+  }
+}

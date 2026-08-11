@@ -1,0 +1,1878 @@
+/*=========================================
+  FLASH DEALS SECTION
+=========================================*/
+
+/* .flash-deals {
+  margin: 70px 0 40px;
+} */
+
+/*=========================================
+  SECTION TITLE
+=========================================*/
+/* 
+.title-icon {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  margin-bottom: 60px;
+}
+
+.title-icon.t-column {
+  flex-direction: column;
+  align-items: center;
+}
+
+.title-icon.t-column::before {
+  content: "";
+
+  position: absolute;
+
+  top: 23px;
+
+  left: 0;
+
+  width: 100%;
+
+  height: 1px;
+
+  background: #eeeeee;
+
+  z-index: -1;
+}
+
+.t-inside {
+  background: #fff;
+
+  padding: 0 35px;
+}
+
+.t-inside img {
+  display: block;
+}
+
+.title-icon h1 {
+  margin-top: 20px;
+
+  font-size: 22px;
+
+  font-weight: 700;
+
+  color: #222;
+} */
+
+/*=========================================
+ SWIPER
+=========================================*/
+/* 
+.flashDealsSwiper {
+  padding-top: 140px;
+
+  padding-bottom: 45px;
+}
+
+.flashDealsSwiper .swiper-slide {
+  height: auto;
+}
+
+.flashDealsSwiper .swiper-pagination {
+  bottom: 0;
+}
+
+.flashDealsSwiper .swiper-pagination-bullet {
+  width: 11px;
+
+  height: 11px;
+
+  opacity: 0.25;
+
+  background: #333;
+}
+
+.flashDealsSwiper .swiper-pagination-bullet-active {
+  opacity: 1;
+} */
+
+/*=========================================
+ PRODUCT CARD
+=========================================*/
+/* 
+.product-inner {
+  position: relative;
+}
+
+.product-countd.pd-bd {
+  border: 2px solid #eaeaea;
+
+  border-radius: 10px;
+
+  background: #fff;
+
+  padding: 0 25px 25px;
+
+  margin-top: 0;
+}
+
+.product-item-countd {
+  text-align: center;
+} */
+
+/*=========================================
+ PRODUCT IMAGE FLOAT
+=========================================*/
+
+/* .product-head {
+  position: relative;
+
+  text-align: center;
+
+  margin-top: -140px;
+
+  height: 280px;
+
+  display: flex;
+
+  align-items: flex-end;
+
+  justify-content: center;
+}
+
+.product-head a {
+  display: block;
+}
+
+.product-head img {
+  width: auto;
+
+  height: 270px;
+
+  max-width: 100%;
+
+  object-fit: contain;
+
+  margin: auto;
+}
+
+.product-img {
+  position: relative;
+} */
+
+/*=========================================
+ DISCOUNT BADGE
+=========================================*/
+
+/* .ribbon-price.v3 {
+  position: absolute;
+
+  width: 62px;
+
+  height: 62px;
+
+  line-height: 62px;
+
+  border-radius: 50%;
+
+  top: 0;
+
+  left: 40px;
+
+  z-index: 5;
+}
+
+.ribbon-price.red {
+  background: #ff5050;
+}
+
+.ribbon-price span {
+  color: white;
+
+  font-size: 12px;
+
+  font-weight: 600;
+} */
+
+/*=========================================
+ PRODUCT INFO
+=========================================*/
+/* 
+.product-info {
+  margin-top: 25px;
+}
+
+.product-cate {
+  color: #999;
+
+  font-size: 12px;
+
+  text-transform: capitalize;
+
+  margin-bottom: 20px;
+}
+
+.text-center {
+  text-align: center;
+}
+
+.product-title {
+  margin-top: 35px;
+
+  margin-bottom: 12px;
+}
+
+.product-title a {
+  color: #222;
+
+  text-decoration: none;
+}
+
+.product-title.v2 {
+  font-size: 16px;
+
+  line-height: 24px;
+} */
+
+/*=========================================
+ PRICE
+=========================================*/
+
+/* .product-price {
+  height: 58px;
+
+  width: 238px;
+
+  margin: auto;
+
+  border-radius: 60px;
+
+  background: #f5f5f5;
+
+  line-height: 58px;
+
+  font-size: 20px;
+
+  font-weight: 310;
+}
+
+.product-price .red {
+  color: #ff2929;
+}
+
+.product-price1 .old {
+  color: #aaa;
+
+  font-size: 16px;
+
+  margin-left: 5px;
+
+  text-decoration: line-through;
+} */
+
+/*=========================================
+ DEAL PROGRESS
+=========================================*/
+
+/* .deal-progress {
+  padding-top: 40px;
+
+  padding-bottom: 20px;
+}
+
+.deal-stock {
+  display: flex;
+
+  justify-content: space-between;
+
+  padding-bottom: 13px;
+}
+
+.deal-stock span {
+  color: #999;
+
+  font-size: 13px;
+}
+
+.deal-stock strong {
+  color: #333;
+
+  font-weight: normal;
+}
+
+.progress {
+  height: 9px;
+
+  background: #eee;
+
+  border-radius: 10px;
+
+  overflow: hidden;
+}
+
+.progress-bar {
+  display: block;
+
+  height: 100%;
+
+  border-radius: 10px;
+
+  background: linear-gradient(122deg, #c26af5, #54f0ff);
+} */
+
+/*=========================================
+ COUNTDOWN
+=========================================*/
+/* 
+.time-cound p {
+  color: #666;
+
+  font-size: 16px;
+
+  font-weight: 500;
+
+  margin-bottom: 25px;
+}
+
+.countdown-time {
+  display: flex;
+
+  justify-content: center;
+
+  gap: 10px;
+}
+
+.count-box {
+  width: 55px;
+
+  height: 55px;
+
+  border-radius: 50%;
+
+  background: #f5f5f5;
+
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+
+  justify-content: center;
+}
+
+.count-box span {
+  font-size: 18px;
+
+  font-weight: 700;
+
+  color: #333;
+}
+
+.count-box small {
+  font-size: 10px;
+
+  color: #999;
+}
+
+.labelexpired {
+  text-align: center;
+
+  font-size: 18px;
+
+  font-weight: 600;
+} */
+
+/*=========================================
+ RESPONSIVE
+=========================================*/
+
+/* @media (max-width: 1200px) {
+  .flashDealsSwiper {
+    padding-top: 100px;
+  }
+
+  .product-head {
+    margin-top: -100px;
+  }
+
+  .product-head img {
+    height: 230px;
+  }
+}
+
+@media (max-width: 768px) {
+  .flash-deals {
+    margin: 50px 0 35px;
+  }
+
+  .title-icon {
+    margin-bottom: 40px;
+  }
+
+  .flashDealsSwiper {
+    padding-top: 80px;
+  }
+
+  .product-countd.pd-bd {
+    padding: 0 15px 20px;
+  }
+
+  .product-head {
+    margin-top: -80px;
+
+    height: 220px;
+  }
+
+  .product-head img {
+    height: 210px;
+  }
+}
+
+@media (max-width: 576px) {
+  .title-icon h1 {
+    font-size: 18px;
+  }
+
+  .t-inside {
+    padding: 0 20px;
+  }
+
+  .product-price {
+    width: 200px;
+  }
+
+  .count-box {
+    width: 48px;
+
+    height: 48px;
+  }
+} */
+/* //--------------------------------new code css-------------------------------------- */
+/*=========================================
+  FLASH DEALS SECTION
+=========================================*/
+
+/* .flash-deals {
+  margin: 70px 0 40px;
+} */
+
+/*=========================================
+  SECTION TITLE
+=========================================*/
+
+/* .title-icon {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  margin-bottom: 60px;
+}
+
+.title-icon.t-column {
+  flex-direction: column;
+  align-items: center;
+}
+
+.title-icon.t-column::before {
+  content: "";
+
+  position: absolute;
+
+  top: 23px;
+  left: 0;
+
+  width: 100%;
+  height: 1px;
+
+  background: #eeeeee;
+
+  z-index: -1;
+}
+
+.t-inside {
+  background: #fff;
+  padding: 0 35px;
+}
+
+.t-inside img {
+  display: block;
+}
+
+.title-icon h1 {
+  margin-top: 20px;
+
+  font-size: 22px;
+  font-weight: 700;
+
+  color: #222;
+} */
+
+/*=========================================
+  SWIPER
+=========================================*/
+/* 
+.flashDealsSwiper {
+  padding-top: 40px;
+
+  padding-bottom: 45px;
+
+  overflow: hidden;
+}
+
+.flashDealsSwiper .swiper-slide {
+  height: auto;
+
+  display: flex;
+}
+
+.flashDealsSwiper .swiper-pagination {
+  bottom: 0;
+}
+
+.flashDealsSwiper .swiper-pagination-bullet {
+  width: 11px;
+
+  height: 11px;
+
+  opacity: 0.25;
+
+  background: #333;
+}
+
+.flashDealsSwiper .swiper-pagination-bullet-active {
+  opacity: 1;
+} */
+
+/*=========================================
+  PRODUCT CARD
+=========================================*/
+/* 
+.product-inner {
+  position: relative;
+
+  width: 100%;
+} */
+
+/* .product-countd.pd-bd {
+  width: 100%;
+
+  height: 100%;
+
+  border: 2px solid #eaeaea;
+
+  border-radius: 10px;
+
+  background: #fff;
+
+  padding: 40px 25px 25px;
+
+  margin-top: 60px;
+} */
+/* .product-countd.pd-bd {
+  width: 100%;
+
+  min-height: 620px;
+
+  border: 2px solid #eaeaea;
+
+  border-radius: 10px;
+
+  background: #fff;
+
+  padding: 20px 25px 30px;
+
+  position: relative;
+
+  overflow: hidden;
+}
+
+.product-item-countd {
+  text-align: center;
+}
+ */
+/*=========================================
+  PRODUCT IMAGE
+=========================================*/
+
+/* .product-img {
+  position: relative;
+} */
+
+/* .product-head {
+  position: relative;
+
+  height: 260px;
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  margin-top: -60px;
+}
+
+.product-head a {
+  display: block;
+
+  width: 100%;
+}
+
+.product-head img {
+  width: 100%;
+
+  height: 240px;
+
+  object-fit: contain;
+} */
+
+/* .product-head {
+  position: relative;
+
+  height: 260px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  margin-top: 0;
+
+  padding-top: 20px;
+}
+
+.product-head a {
+  width: 100%;
+
+  height: 100%;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+}
+
+.product-head img {
+  width: 100%;
+
+  height: 240px;
+
+  object-fit: contain;
+
+  display: block;
+} */
+
+/*=========================================
+ DISCOUNT BADGE
+=========================================*/
+
+/* .ribbon-price.v3 {
+  position: absolute;
+
+  width: 62px;
+
+  height: 62px;
+
+  line-height: 62px;
+
+  border-radius: 50%;
+
+  top: 15px;
+
+  right: 15px;
+
+  left: auto;
+
+  z-index: 20;
+}
+.ribbon-price.red {
+  background: #ff5050;
+}
+
+.ribbon-price span {
+  color: #fff;
+
+  font-size: 12px;
+
+  font-weight: 600;
+} */
+
+/*=========================================
+ PRODUCT INFO
+=========================================*/
+
+/* .product-info {
+  margin-top: 25px;
+}
+
+.product-cate {
+  color: #999;
+
+  font-size: 12px;
+
+  text-transform: capitalize;
+
+  margin-bottom: 20px;
+}
+
+.text-center {
+  text-align: center;
+}
+
+.product-title {
+  margin-top: 35px;
+
+  margin-bottom: 12px;
+}
+
+.product-title a {
+  color: #222;
+
+  text-decoration: none;
+}
+
+.product-title.v2 {
+  font-size: 16px;
+
+  line-height: 24px;
+} */
+/*=========================================
+ PRICE
+=========================================*/
+
+/* .product-price {
+  height: 58px;
+
+  width: 238px;
+
+  margin: auto;
+
+  border-radius: 60px;
+
+  background: #f5f5f5;
+
+  line-height: 58px;
+
+  font-size: 20px;
+
+  font-weight: 300;
+
+  text-align: center;
+}
+
+.product-price .red {
+  color: #ff2929;
+}
+
+.product-price .old {
+  color: #aaa;
+
+  font-size: 16px;
+
+  margin-left: 5px;
+
+  text-decoration: line-through;
+} */
+
+/*=========================================
+ DEAL PROGRESS
+=========================================*/
+
+/* .deal-progress {
+  padding-top: 40px;
+
+  padding-bottom: 20px;
+}
+
+.deal-stock {
+  display: flex;
+
+  justify-content: space-between;
+
+  padding-bottom: 13px;
+}
+
+.deal-stock span {
+  color: #999;
+
+  font-size: 13px;
+}
+
+.deal-stock strong {
+  color: #333;
+
+  font-weight: normal;
+}
+
+.progress {
+  width: 100%;
+
+  height: 9px;
+
+  background: #eee;
+
+  border-radius: 10px;
+
+  overflow: hidden;
+}
+
+.progress-bar {
+  display: block;
+
+  height: 100%;
+
+  border-radius: 10px;
+
+  background: linear-gradient(122deg, #c26af5, #54f0ff);
+} */
+
+/*=========================================
+ COUNTDOWN
+=========================================*/
+/* 
+.time-cound {
+  margin-top: 10px;
+}
+
+.time-cound p {
+  color: #666;
+
+  font-size: 16px;
+
+  font-weight: 500;
+
+  margin-bottom: 25px;
+}
+
+.countdown-time {
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  gap: 10px;
+}
+
+.count-box {
+  width: 55px;
+
+  height: 55px;
+
+  border-radius: 50%;
+
+  background: #f5f5f5;
+
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+
+  justify-content: center;
+}
+
+.count-box span {
+  font-size: 18px;
+
+  font-weight: 700;
+
+  color: #333;
+}
+
+.count-box small {
+  font-size: 10px;
+
+  color: #999;
+}
+
+.labelexpired {
+  text-align: center;
+
+  font-size: 18px;
+
+  font-weight: 600;
+} */
+
+/*=========================================
+ SWIPER CARD ALIGNMENT
+=========================================*/
+/* 
+.flashDealsSwiper .swiper-wrapper {
+  align-items: stretch;
+}
+
+.flashDealsSwiper .swiper-slide > * {
+  width: 100%;
+} */
+
+/*=========================================
+ RESPONSIVE
+=========================================*/
+/* 
+@media (max-width: 1200px) {
+  .flashDealsSwiper {
+    padding-top: 50px;
+  }
+
+  .product-countd.pd-bd {
+    padding: 35px 20px 25px;
+  }
+
+  .product-head {
+    height: 240px;
+
+    margin-top: -50px;
+  }
+
+  .product-head img {
+    height: 220px;
+  }
+
+  .product-price {
+    width: 220px;
+
+    font-size: 18px;
+  }
+
+  .count-box {
+    width: 52px;
+
+    height: 52px;
+  }
+} */
+
+/*=========================================
+ TABLET
+=========================================*/
+/* 
+@media (max-width: 768px) {
+  .flash-deals {
+    margin: 50px 0 35px;
+  }
+
+  .title-icon {
+    margin-bottom: 40px;
+  }
+
+  .title-icon h1 {
+    font-size: 20px;
+  }
+
+  .flashDealsSwiper {
+    padding-top: 40px;
+
+    padding-bottom: 40px;
+  }
+
+  .product-countd.pd-bd {
+    padding: 30px 15px 20px;
+
+    margin-top: 50px;
+  }
+
+  .product-head {
+    height: 220px;
+
+    margin-top: -45px;
+  }
+
+  .product-head img {
+    height: 200px;
+  }
+
+  .product-title {
+    margin-top: 25px;
+  }
+
+  .product-price {
+    width: 200px;
+
+    height: 55px;
+
+    line-height: 55px;
+  }
+
+  .deal-progress {
+    padding-top: 30px;
+  }
+
+  .count-box {
+    width: 48px;
+
+    height: 48px;
+  }
+
+  .count-box span {
+    font-size: 16px;
+  }
+} */
+
+/*=========================================
+ MOBILE
+=========================================*/
+/* 
+@media (max-width: 576px) {
+  .flash-deals {
+    margin: 40px 0 30px;
+  }
+
+  .title-icon h1 {
+    font-size: 18px;
+  }
+
+  .t-inside {
+    padding: 0 20px;
+  }
+
+  .product-countd.pd-bd {
+    margin-top: 40px;
+
+    padding: 25px 15px 20px;
+  }
+
+  .product-head {
+    height: 200px;
+
+    margin-top: -40px;
+  }
+
+  .product-head img {
+    height: 180px;
+  }
+
+  .ribbon-price.v3 {
+    width: 55px;
+
+    height: 55px;
+
+    line-height: 55px;
+
+    left: 15px;
+
+    top: 15px;
+  }
+
+  .product-price {
+    width: 180px;
+
+    height: 50px;
+
+    line-height: 50px;
+
+    font-size: 17px;
+  }
+
+  .product-price .old {
+    font-size: 14px;
+  }
+
+  .deal-stock span {
+    font-size: 12px;
+  }
+
+  .time-cound p {
+    font-size: 14px;
+  }
+
+  .countdown-time {
+    gap: 7px;
+  }
+
+  .count-box {
+    width: 45px;
+
+    height: 45px;
+  }
+
+  .count-box span {
+    font-size: 15px;
+  }
+
+  .count-box small {
+    font-size: 9px;
+  }
+} */
+
+/*=========================================
+ EXTRA SMALL MOBILE
+=========================================*/
+/* 
+@media (max-width: 400px) {
+  .product-head {
+    height: 180px;
+  }
+
+  .product-head img {
+    height: 160px;
+  }
+
+  .product-price {
+    width: 160px;
+  }
+
+  .countdown-time {
+    gap: 5px;
+  }
+
+  .count-box {
+    width: 40px;
+
+    height: 40px;
+  }
+
+  .count-box span {
+    font-size: 13px;
+  }
+
+  .count-box small {
+    font-size: 8px;
+  }
+}
+.product-inner {
+  height: 100%;
+}
+
+.product-item-countd {
+  height: 100%;
+
+  display: flex;
+
+  flex-direction: column;
+}
+
+.product-info {
+  flex: 1;
+} */
+
+/* //-------------------------css------------------------------------- */
+/*=========================================
+  FLASH DEALS SECTION
+=========================================*/
+
+.flash-deals {
+  margin: 70px 0 40px;
+}
+
+/*=========================================
+  SECTION TITLE
+=========================================*/
+
+.title-icon {
+  position: relative;
+
+  display: flex;
+
+  justify-content: center;
+
+  margin-bottom: 60px;
+}
+
+.title-icon.t-column {
+  flex-direction: column;
+
+  align-items: center;
+}
+
+.title-icon.t-column::before {
+  content: "";
+
+  position: absolute;
+
+  top: 23%;
+
+  left: 0;
+
+  width: 100%;
+
+  height: 1px;
+
+  background: #eeeeee;
+
+  z-index: -1;
+}
+
+.t-inside {
+  background: #ffffff;
+
+  padding: 0 35px;
+}
+
+.t-inside img {
+  display: block;
+}
+
+.title-icon h1 {
+  margin-top: 20px;
+
+  font-size: 20px;
+
+  font-weight: 700;
+
+  color: #222;
+}
+
+/*=========================================
+  SWIPER
+=========================================*/
+
+.flashDealsSwiper {
+  padding-top: 0;
+
+  padding-bottom: 45px;
+
+  overflow: hidden;
+}
+
+.flashDealsSwiper .swiper-wrapper {
+  align-items: stretch;
+}
+
+.flashDealsSwiper .swiper-slide {
+  height: auto;
+
+  display: flex;
+}
+
+.flashDealsSwiper .swiper-slide > * {
+  width: 100%;
+}
+
+.flashDealsSwiper .swiper-pagination {
+  position: relative;
+
+  margin-top: 44px;
+}
+
+.flashDealsSwiper .swiper-pagination-bullet {
+  width: 11px;
+
+  height: 11px;
+
+  background: #333;
+
+  opacity: 0.21;
+}
+
+.flashDealsSwiper .swiper-pagination-bullet-active {
+  opacity: 1;
+}
+
+/*=========================================
+  PRODUCT CARD
+=========================================*/
+
+.product-inner {
+  width: 100%;
+
+  position: relative;
+}
+
+.product-countd.pd-bd {
+  width: 100%;
+
+  border: 2px solid #eaeaea;
+
+  border-radius: 10px;
+
+  background: #ffffff;
+
+  padding: 20px 25px 30px;
+
+  margin-top: 140px;
+
+  overflow: visible;
+}
+
+.product-item-countd {
+  width: 100%;
+
+  text-align: center;
+
+  display: flex;
+
+  flex-direction: column;
+}
+
+/*=========================================
+  PRODUCT IMAGE AREA
+=========================================*/
+
+.product-head {
+  position: relative;
+
+  height: 360px;
+
+  margin-top: -100px;
+
+  margin-left: 0px;
+  margin-bottom: 200px;
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+}
+
+.product-head a {
+  display: block;
+
+  width: 100%;
+
+  height: 100%;
+}
+
+/* Next.js Image wrapper */
+
+.flash-image-wrapper {
+  position: relative;
+
+  width: 100%;
+
+  height: 260px;
+}
+
+/* Product image */
+
+.flash-product-image {
+  object-fit: contain;
+}
+/*=========================================
+  DISCOUNT BADGE
+=========================================*/
+
+.ribbon-price {
+  position: absolute;
+
+  display: inline-block;
+
+  text-align: center;
+
+  border-radius: 50%;
+}
+
+.ribbon-price.v3 {
+  width: 62px;
+
+  height: 62px;
+
+  line-height: 62px;
+
+  top: 20px;
+
+  left: 15px;
+
+  z-index: 20;
+}
+
+.ribbon-price.red {
+  background: #ff5050;
+}
+
+.ribbon-price span {
+  color: #ffffff;
+
+  font-size: 12px;
+
+  font-weight: 600;
+}
+
+/*=========================================
+  PRODUCT INFO
+=========================================*/
+
+.product-info {
+  margin-top: 25px;
+
+  flex: 1;
+}
+
+.product-cate {
+  color: #999;
+
+  font-size: 12px;
+
+  text-transform: capitalize;
+
+  margin-bottom: 20px;
+}
+
+.text-center {
+  text-align: center;
+}
+
+/*=========================================
+  PRODUCT TITLE
+=========================================*/
+
+.product-title {
+  margin-top: 35px;
+
+  margin-bottom: 12px;
+}
+
+.product-title a {
+  color: #222;
+
+  text-decoration: none;
+}
+
+.product-title.v2 {
+  font-size: 16px;
+
+  line-height: 24px;
+}
+
+@media (min-width: 1025px) {
+  .product-title.v2 {
+    max-width: 300px;
+
+    margin-left: auto;
+
+    margin-right: auto;
+  }
+}
+
+/*=========================================
+  PRICE
+=========================================*/
+
+.product-price {
+  width: 238px;
+
+  height: 58px;
+
+  margin: 0 auto;
+
+  border-radius: 999px;
+
+  background: #f5f5f5;
+
+  line-height: 58px;
+
+  text-align: center;
+
+  font-size: 23px;
+
+  font-weight: 300;
+}
+
+.product-price .red {
+  color: #ff2929;
+}
+
+.product-price .old {
+  color: #aaa;
+
+  font-size: 16px;
+
+  margin-left: 5px;
+
+  text-decoration: line-through;
+}
+
+/*=========================================
+  DEAL PROGRESS
+=========================================*/
+
+.deal-progress {
+  padding-top: 40px;
+
+  padding-bottom: 20px;
+}
+
+.deal-stock {
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  padding-bottom: 13px;
+}
+
+.deal-stock span {
+  color: #999;
+
+  font-size: 13px;
+}
+
+.deal-stock strong {
+  color: #333;
+
+  font-weight: 400;
+
+  margin-left: 3px;
+}
+
+/*=========================================
+  Updated css for redux/cart
+=========================================*/
+.flash-cart-btn {
+  width: 100%;
+  height: 48px;
+  margin-top: 20px;
+  border: none;
+  border-radius: 30px;
+  background: #ff4d4f;
+  color: #fff;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.flash-cart-btn:hover {
+  background: #e53935;
+}
+/*=========================================
+  PROGRESS BAR
+=========================================*/
+
+.progress {
+  width: 100%;
+
+  height: 9px;
+
+  background: #eeeeee;
+
+  border-radius: 10px;
+
+  overflow: hidden;
+}
+
+.progress-bar {
+  display: block;
+
+  height: 100%;
+
+  border-radius: 10px;
+
+  background: linear-gradient(122deg, #c26af5, #54f0ff);
+}
+/*=========================================
+  COUNTDOWN
+=========================================*/
+
+.time-cound {
+  margin-top: 10px;
+}
+
+.time-cound p {
+  color: #666;
+
+  font-size: 16px;
+
+  font-weight: 500;
+
+  margin-bottom: 33px;
+}
+
+.countdown-time {
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  gap: 10px;
+}
+
+.count-box {
+  width: 55px;
+
+  height: 55px;
+
+  border-radius: 50%;
+
+  background: #f5f5f5;
+
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+
+  justify-content: center;
+}
+
+.count-box span {
+  font-size: 18px;
+
+  font-weight: 700;
+
+  color: #333;
+}
+
+.count-box small {
+  font-size: 10px;
+
+  color: #999;
+}
+
+.labelexpired {
+  text-align: center;
+
+  font-size: 18px;
+
+  font-weight: 600;
+}
+
+/*=========================================
+  LARGE DESKTOP
+=========================================*/
+
+@media (min-width: 1600px) {
+  .product-countd.pd-bd {
+    padding-left: 32px;
+
+    padding-right: 32px;
+
+    padding-bottom: 40px;
+  }
+}
+
+/*=========================================
+  DESKTOP / LAPTOP
+=========================================*/
+
+@media (max-width: 1200px) {
+  .product-countd.pd-bd {
+    padding: 20px 20px 30px;
+  }
+
+  .product-head {
+    height: 240px;
+
+    margin-top: -120px;
+  }
+
+  .flash-image-wrapper {
+    height: 240px;
+  }
+
+  .product-price {
+    width: 220px;
+
+    font-size: 20px;
+  }
+
+  .count-box {
+    width: 52px;
+
+    height: 52px;
+  }
+}
+
+/*=========================================
+  TABLET
+=========================================*/
+
+@media (max-width: 768px) {
+  .flash-deals {
+    margin: 50px 0 35px;
+  }
+
+  .title-icon {
+    margin-bottom: 40px;
+  }
+
+  .title-icon h1 {
+    font-size: 20px;
+  }
+
+  .product-countd.pd-bd {
+    margin-top: 100px;
+
+    padding: 20px 15px 25px;
+  }
+
+  .product-head {
+    height: 220px;
+
+    margin-top: -100px;
+  }
+
+  .flash-image-wrapper {
+    height: 220px;
+  }
+
+  .product-price {
+    width: 200px;
+
+    height: 55px;
+
+    line-height: 55px;
+
+    font-size: 18px;
+  }
+
+  .deal-progress {
+    padding-top: 30px;
+  }
+
+  .count-box {
+    width: 48px;
+
+    height: 48px;
+  }
+
+  .count-box span {
+    font-size: 16px;
+  }
+}
+/*=========================================
+  MOBILE
+=========================================*/
+
+@media (max-width: 576px) {
+  .flash-deals {
+    margin: 40px 0 30px;
+  }
+
+  .title-icon h1 {
+    font-size: 18px;
+  }
+
+  .t-inside {
+    padding: 0 20px;
+  }
+
+  .product-countd.pd-bd {
+    margin-top: 90px;
+
+    padding: 20px 15px 20px;
+  }
+
+  .product-head {
+    height: 200px;
+
+    margin-top: -90px;
+  }
+
+  .flash-image-wrapper {
+    height: 200px;
+  }
+
+  .ribbon-price.v3 {
+    width: 55px;
+
+    height: 55px;
+
+    line-height: 55px;
+
+    top: 15px;
+
+    left: 15px;
+  }
+
+  .product-price {
+    width: 180px;
+
+    height: 50px;
+
+    line-height: 50px;
+
+    font-size: 17px;
+  }
+
+  .product-price .old {
+    font-size: 14px;
+  }
+
+  .deal-stock span {
+    font-size: 12px;
+  }
+
+  .time-cound p {
+    font-size: 14px;
+  }
+
+  .countdown-time {
+    gap: 7px;
+  }
+
+  .count-box {
+    width: 45px;
+
+    height: 45px;
+  }
+
+  .count-box span {
+    font-size: 15px;
+  }
+
+  .count-box small {
+    font-size: 9px;
+  }
+}
+
+/*=========================================
+ EXTRA SMALL MOBILE
+=========================================*/
+
+@media (max-width: 400px) {
+  .product-countd.pd-bd {
+    margin-top: 80px;
+
+    padding-left: 12px;
+
+    padding-right: 12px;
+  }
+
+  .product-head {
+    height: 180px;
+
+    margin-top: -80px;
+  }
+
+  .flash-image-wrapper {
+    height: 180px;
+  }
+
+  .product-price {
+    width: 160px;
+  }
+
+  .countdown-time {
+    gap: 5px;
+  }
+
+  .count-box {
+    width: 40px;
+
+    height: 40px;
+  }
+
+  .count-box span {
+    font-size: 13px;
+  }
+
+  .count-box small {
+    font-size: 8px;
+  }
+}
+
+/*=========================================
+ FINAL SWIPER ALIGNMENT
+=========================================*/
+
+.flash-slide-item {
+  height: 100%;
+
+  display: flex;
+}
+
+.flash-slide-item .product-inner {
+  height: 90%;
+}
+
+/*=========================================
+ NEXT IMAGE FIX
+=========================================*/
+
+.flash-product-image {
+  object-fit: contain !important;
+}
+
+.flash-image-wrapper img {
+  max-width: none;
+}

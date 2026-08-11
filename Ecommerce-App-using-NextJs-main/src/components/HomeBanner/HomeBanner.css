@@ -1,0 +1,133 @@
+/*======================================
+HOME BANNER
+======================================*/
+
+.homepage-banner {
+  margin: 40px 0 70px;
+}
+
+.homepage-banner-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+}
+
+/*======================================
+CARD
+======================================*/
+
+.banner-card {
+  position: relative;
+  height: 340px;
+  border-radius: 12px;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.banner-image {
+  object-fit: cover;
+  transition: transform 0.6s;
+}
+
+.banner-card:hover .banner-image {
+  transform: scale(1.08);
+}
+
+/*======================================
+CONTENT
+======================================*/
+
+.banner-content {
+  position: absolute;
+  top: 70px;
+  left: 60px;
+  max-width: 220px;
+  z-index: 5;
+}
+
+.banner-name {
+  font-size: 28px;
+  font-weight: 500;
+  color: #222;
+  line-height: 1.35;
+  margin-bottom: 18px;
+}
+
+.banner-price {
+  color: #888;
+  font-size: 17px;
+  margin-bottom: 25px;
+}
+
+.banner-price span {
+  color: #ff5252;
+  font-size: 34px;
+  font-weight: 700;
+}
+
+.banner-shop-btn {
+  border: none;
+  background: transparent;
+  color: #ff5252;
+  font-weight: 600;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.banner-shop-btn:hover {
+  transform: translateX(5px);
+}
+
+/*======================================
+RESPONSIVE
+======================================*/
+
+@media (max-width: 991px) {
+  .homepage-banner-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .banner-card {
+    height: 300px;
+  }
+}
+
+@media (max-width: 768px) {
+  .banner-content {
+    left: 35px;
+    top: 45px;
+  }
+
+  .banner-name {
+    font-size: 22px;
+  }
+
+  .banner-price span {
+    font-size: 28px;
+  }
+}
+
+@media (max-width: 576px) {
+  .banner-card {
+    height: 240px;
+  }
+
+  .banner-content {
+    left: 25px;
+    top: 30px;
+    max-width: 170px;
+  }
+
+  .banner-name {
+    font-size: 18px;
+    margin-bottom: 10px;
+  }
+
+  .banner-price {
+    margin-bottom: 15px;
+  }
+
+  .banner-price span {
+    font-size: 22px;
+  }
+}

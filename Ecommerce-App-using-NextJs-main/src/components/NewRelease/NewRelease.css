@@ -1,0 +1,746 @@
+/*=====================================================
+NEW RELEASE SECTION
+=====================================================*/
+
+.new-release {
+  padding: 90px 0;
+  background: #fff;
+}
+
+.container-240 {
+  width: 100%;
+  max-width: 1430px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/*=====================================================
+RELEASE HEADING
+=====================================================*/
+
+/*=====================================================
+SECTION HEADING
+=====================================================*/
+
+.release-heading {
+  position: relative;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  text-align: center;
+
+  margin-bottom: 46px;
+
+  z-index: 1;
+}
+
+/* Horizontal line behind icon */
+.release-heading::before {
+  content: "";
+
+  position: absolute;
+  top: 18px;
+  left: 0;
+  right: 0;
+
+  height: 1px;
+
+  background: #eeeeee;
+
+  z-index: -1;
+}
+
+/* Icon */
+.release-icon {
+  background: #fff;
+  padding: 0 18px;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Title */
+.release-heading h2 {
+  margin-top: 18px;
+
+  font-size: 34px;
+  font-weight: 700;
+
+  color: #222;
+}
+
+@media (max-width: 768px) {
+  .release-heading {
+    margin-bottom: 35px;
+  }
+
+  .release-heading h2 {
+    font-size: 28px;
+  }
+}
+
+/*=====================================================
+HEADER
+=====================================================*/
+
+.release-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+  margin-bottom: 55px;
+}
+
+.title-icon {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.title-icon img {
+  display: block;
+}
+
+.title-icon h2 {
+  margin: 0;
+  font-size: 32px;
+  font-weight: 700;
+  color: #222;
+  line-height: 1;
+}
+
+/*=====================================================
+CATEGORY TABS
+=====================================================*/
+
+.nr-tabs {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+
+  gap: 12px;
+
+  margin: 45px 0 82px;
+
+  padding: 0;
+  list-style: none;
+
+  background: transparent;
+}
+
+.nr-tabs li {
+  list-style: none;
+}
+
+.nr-tabs button {
+  height: 46px;
+  padding: 0 24px;
+
+  border: 1px solid #e7e7e7;
+  border-radius: 999px;
+
+  background: #fff;
+  color: #666;
+
+  font-size: 14px;
+  font-weight: 500;
+
+  cursor: pointer;
+
+  transition: all 0.3s ease;
+}
+
+.nr-tabs li.active button,
+.nr-tabs button:hover {
+  color: #fff;
+  border-color: transparent;
+
+  background: linear-gradient(122deg, rgb(194, 106, 245), rgb(84, 240, 255));
+}
+
+/*==============================
+Responsive
+==============================*/
+
+@media (max-width: 992px) {
+  .nr-tabs {
+    gap: 10px;
+    margin: 35px 0 60px;
+  }
+
+  .nr-tabs button {
+    padding: 0 20px;
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 768px) {
+  .nr-tabs {
+    justify-content: center;
+    gap: 10px;
+    margin: 30px 0 45px;
+  }
+
+  .nr-tabs button {
+    height: 42px;
+    padding: 0 18px;
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 576px) {
+  .nr-tabs {
+    margin: 25px 0 35px;
+  }
+
+  .nr-tabs button {
+    width: 100%;
+  }
+}
+/*=====================================================
+SWIPER
+=====================================================*/
+
+.new-release-slider {
+  position: relative;
+}
+
+.new-release-slider .swiper {
+  overflow: hidden;
+  padding-bottom: 55px;
+}
+
+.new-release-slider .swiper-slide {
+  width: 100%;
+}
+
+/*=====================================================
+PRODUCT GRID
+=====================================================*/
+
+.release-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 28px;
+}
+
+/*=====================================================
+CARD
+=====================================================*/
+
+.release-card {
+  position: relative;
+  padding-bottom: 72px;
+}
+
+.release-card-inner {
+  position: relative;
+
+  display: flex;
+  flex-direction: column;
+
+  height: 100%;
+
+  padding: 26px;
+
+  background: #fff;
+
+  border: 2px solid #f2f2f2;
+  border-radius: 10px;
+
+  transition: all 0.35s ease;
+
+  overflow: visible;
+}
+
+.release-card:hover .release-card-inner {
+  transform: translateY(-4px);
+
+  border-color: transparent;
+
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.12);
+}
+
+/*=====================================================
+SALE BADGE
+=====================================================*/
+
+.sale-badge {
+  position: absolute;
+  top: 18px;
+  left: 18px;
+
+  min-width: 54px;
+  height: 28px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 0 12px;
+
+  background: #ff5050;
+  color: #fff;
+
+  font-size: 13px;
+  font-weight: 700;
+
+  border-radius: 30px;
+
+  z-index: 5;
+}
+
+/*=====================================================
+PRODUCT IMAGE
+=====================================================*/
+
+.release-image {
+  position: relative;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  height: 250px;
+  margin-bottom: 22px;
+
+  overflow: hidden;
+}
+
+.release-image img,
+.product-image {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+
+  transition: transform 0.35s ease;
+}
+
+.release-card:hover .product-image {
+  transform: scale(1.05);
+}
+
+/*=====================================================
+PRODUCT INFO
+=====================================================*/
+
+.release-info {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.release-category {
+  margin-bottom: 8px;
+
+  color: #999;
+  font-size: 12px;
+  font-weight: 400;
+  text-transform: capitalize;
+}
+
+.release-title {
+  margin: 0 0 14px;
+
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 1.45;
+}
+
+.release-title a {
+  color: #222;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.release-title a:hover {
+  color: #6c5ce7;
+}
+
+/*=====================================================
+RATING
+=====================================================*/
+
+.release-rating {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+
+  margin-bottom: 14px;
+}
+
+.release-rating span {
+  color: #ffb933;
+  font-size: 14px;
+  line-height: 1;
+}
+
+/*=====================================================
+PRICE
+=====================================================*/
+
+.release-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  margin-top: auto;
+}
+
+.release-price {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.current-price {
+  color: #333;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.old-price {
+  margin-left: 8px;
+
+  color: #999;
+  font-size: 15px;
+  text-decoration: line-through;
+}
+
+/*=====================================================
+VIEW BUTTON
+=====================================================*/
+
+.view-btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  width: 42px;
+  height: 42px;
+
+  text-decoration: none;
+
+  transition: 0.3s ease;
+}
+
+.view-btn:hover {
+  transform: scale(1.1);
+}
+
+.icon-eye {
+  width: 24px;
+  height: 13px;
+
+  display: block;
+
+  opacity: 0.65;
+  transition: opacity 0.3s;
+
+  background: url("/images/slider/icon-eye.png") center center / contain
+    no-repeat;
+}
+
+.view-btn:hover .icon-eye {
+  opacity: 1;
+}
+
+/*=====================================================
+CARD HOVER
+=====================================================*/
+
+.release-card:hover .release-title a {
+  color: #6c5ce7;
+}
+
+.release-card:hover .release-card-inner {
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.12);
+}
+/*=====================================================
+HOVER ACTION BAR
+=====================================================*/
+
+.release-actions {
+  position: absolute;
+
+  left: -2px;
+  right: -2px;
+  bottom: -72px;
+
+  height: 72px;
+
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+
+  background: #fff;
+
+  border-left: 2px solid #f2f2f2;
+  border-right: 2px solid #f2f2f2;
+  border-bottom: 2px solid #f2f2f2;
+  border-top: 1px solid #efefef;
+
+  border-radius: 0 0 10px 10px;
+
+  opacity: 0;
+  visibility: hidden;
+
+  transition: all 0.35s ease;
+
+  z-index: 20;
+}
+
+.release-card:hover .release-actions {
+  bottom: -58px;
+
+  opacity: 1;
+  visibility: visible;
+}
+
+.action-btn {
+  width: 72px;
+  height: 42px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  text-decoration: none;
+
+  transition: 0.3s ease;
+}
+
+.action-btn:hover {
+  transform: scale(1.12);
+}
+
+.action-btn span {
+  display: block;
+
+  opacity: 0.65;
+
+  transition: opacity 0.3s ease;
+}
+
+.action-btn:hover span {
+  opacity: 1;
+}
+
+/*=====================================================
+ACTION ICONS
+=====================================================*/
+
+.icon-cart {
+  width: 26px;
+  height: 21px;
+
+  background: url("/images/slider/icon-cart.png") center center / contain
+    no-repeat;
+}
+
+.icon-heart {
+  width: 21px;
+  height: 18px;
+
+  background: url("/images/slider/icon-heart.png") center center / contain
+    no-repeat;
+}
+
+.icon-compare {
+  width: 20px;
+  height: 18px;
+
+  background: url("/images/slider/icon-compare.png") center center / contain
+    no-repeat;
+}
+
+/*=====================================================
+SWIPER PAGINATION
+=====================================================*/
+
+.new-release-slider .swiper-pagination {
+  position: relative;
+  margin-top: 45px;
+}
+
+.new-release-slider .swiper-pagination-bullet {
+  width: 12px;
+  height: 12px;
+
+  background: #d7d7d7;
+
+  opacity: 1;
+
+  transition: 0.3s;
+}
+
+.new-release-slider .swiper-pagination-bullet-active {
+  background: #7a5cff;
+
+  transform: scale(1.15);
+}
+
+/*=====================================================
+RESPONSIVE
+=====================================================*/
+
+/* ---------- Large Laptop ---------- */
+
+@media (max-width: 1400px) {
+  .container-240 {
+    padding: 0 25px;
+  }
+
+  .release-grid {
+    gap: 22px;
+  }
+
+  .release-image {
+    height: 220px;
+  }
+}
+
+/* ---------- Laptop ---------- */
+
+@media (max-width: 1200px) {
+  .release-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+  }
+
+  .release-image {
+    height: 220px;
+  }
+}
+
+/* ---------- Tablet ---------- */
+
+@media (max-width: 992px) {
+  .release-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 24px;
+  }
+
+  .nr-tabs {
+    width: 100%;
+    justify-content: flex-start;
+  }
+
+  .release-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+
+  .release-image {
+    height: 210px;
+  }
+}
+
+/* ---------- Mobile ---------- */
+
+@media (max-width: 768px) {
+  .container-240 {
+    padding: 0 18px;
+  }
+
+  .release-header {
+    align-items: center;
+    text-align: center;
+  }
+
+  .title-icon {
+    justify-content: center;
+    width: 100%;
+  }
+
+  .title-icon h2 {
+    font-size: 26px;
+  }
+
+  .nr-tabs {
+    justify-content: center;
+  }
+
+  .release-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .release-image {
+    height: 240px;
+  }
+
+  .product-image {
+    max-width: 85%;
+    max-height: 210px;
+  }
+
+  /* Always show action bar on mobile */
+
+  .release-card {
+    padding-bottom: 0;
+  }
+
+  .release-actions {
+    position: static;
+
+    opacity: 1;
+    visibility: visible;
+
+    margin-top: 20px;
+
+    height: 65px;
+
+    border: 2px solid #f2f2f2;
+
+    border-radius: 10px;
+  }
+}
+
+/* ---------- Small Mobile ---------- */
+
+@media (max-width: 576px) {
+  .new-release {
+    padding: 55px 0;
+  }
+
+  .title-icon h2 {
+    font-size: 22px;
+  }
+
+  .nr-tabs {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .nr-tabs li {
+    width: 100%;
+  }
+
+  .nr-tabs button {
+    width: 100%;
+  }
+
+  .release-image {
+    height: 200px;
+  }
+
+  .current-price {
+    font-size: 20px;
+  }
+
+  .release-title {
+    font-size: 16px;
+  }
+}

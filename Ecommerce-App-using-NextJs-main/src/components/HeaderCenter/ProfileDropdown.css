@@ -1,0 +1,248 @@
+/*=========================================
+  PROFILE DROPDOWN
+=========================================*/
+
+.profile-dropdown {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.profile-btn {
+  width: 44px;
+  height: 44px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: none;
+  background: transparent;
+  cursor: pointer;
+
+  color: #222;
+  font-size: 22px;
+
+  transition: all 0.3s ease;
+}
+
+.profile-btn:hover {
+  color: #ff6a00;
+}
+
+/*=========================================
+  DROPDOWN MENU
+=========================================*/
+
+.profile-menu {
+  position: absolute;
+  top: calc(100% + 18px);
+  right: 0;
+
+  width: 240px;
+
+  background: #fff;
+
+  border-radius: 10px;
+
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.12);
+
+  border: 1px solid #ececec;
+
+  overflow: hidden;
+
+  opacity: 0;
+  visibility: hidden;
+
+  transform: translateY(10px);
+
+  transition: all 0.3s ease;
+
+  z-index: 999;
+}
+
+.profile-dropdown:hover .profile-menu {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+/*=========================================
+  USER INFO
+=========================================*/
+
+.profile-header {
+  padding: 18px 20px;
+
+  background: #f8f8f8;
+
+  border-bottom: 1px solid #ececec;
+}
+
+.profile-header h4 {
+  margin: 0;
+  font-size: 16px;
+  color: #222;
+}
+
+.profile-header p {
+  margin-top: 6px;
+
+  font-size: 13px;
+  color: #888;
+
+  word-break: break-word;
+}
+
+/*=========================================
+  MENU LINKS
+=========================================*/
+
+.profile-menu ul {
+  list-style: none;
+  margin: 0;
+  padding: 8px 0;
+}
+
+.profile-menu li {
+  width: 100%;
+}
+
+.profile-menu a,
+.profile-menu button {
+  width: 100%;
+
+  display: flex;
+  align-items: center;
+
+  gap: 12px;
+
+  padding: 13px 20px;
+
+  border: none;
+  background: transparent;
+
+  text-decoration: none;
+
+  color: #444;
+  font-size: 15px;
+
+  cursor: pointer;
+
+  transition: all 0.25s ease;
+}
+
+.profile-menu a:hover,
+.profile-menu button:hover {
+  background: #f6f6f6;
+  color: #ff6a00;
+}
+
+.profile-menu svg {
+  font-size: 16px;
+}
+
+/*=========================================
+  DIVIDER
+=========================================*/
+
+.profile-divider {
+  height: 1px;
+  background: #ececec;
+  margin: 8px 0;
+}
+
+/*=========================================
+  LOGOUT BUTTON
+=========================================*/
+
+.logout-btn {
+  color: #e53935 !important;
+}
+
+.logout-btn:hover {
+  background: #fff2f2 !important;
+  color: #e53935 !important;
+}
+
+/*=========================================
+  LOGIN/SIGNUP BUTTONS
+=========================================*/
+
+.auth-links {
+  padding: 16px;
+}
+
+.auth-links a {
+  display: block;
+
+  text-align: center;
+
+  padding: 12px;
+
+  border-radius: 8px;
+
+  text-decoration: none;
+
+  font-size: 15px;
+  font-weight: 600;
+
+  transition: 0.3s;
+}
+
+.login-link {
+  /* background: #e; */
+  color: #333 !important;
+}
+
+.login-link:hover {
+  border-color: #ff6a00;
+  color: #ff6a00 !important;
+}
+
+.signup-link {
+  margin-top: 10px;
+
+  border: 1px solid #ddd;
+
+  color: #333 !important;
+}
+
+.signup-link:hover {
+  border-color: #ff6a00;
+  color: #ff6a00 !important;
+}
+
+/*=========================================
+  MOBILE
+=========================================*/
+
+@media (max-width: 768px) {
+  .profile-menu {
+    width: 220px;
+    right: -20px;
+  }
+
+  .profile-btn {
+    width: 40px;
+    height: 40px;
+
+    font-size: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .profile-menu {
+    width: 200px;
+  }
+
+  .profile-header {
+    padding: 15px;
+  }
+
+  .profile-menu a,
+  .profile-menu button {
+    padding: 12px 15px;
+    font-size: 14px;
+  }
+}

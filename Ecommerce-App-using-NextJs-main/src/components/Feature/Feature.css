@@ -1,0 +1,128 @@
+/*=====================================================
+  FEATURE SECTION
+======================================================*/
+
+.feature {
+  padding: 78px 0;
+  background: #dcb47e;
+  overflow: hidden;
+}
+
+.feature *,
+.feature *::before,
+.feature *::after {
+  box-sizing: border-box;
+}
+
+/*=====================================================
+  FEATURE WRAPPER
+======================================================*/
+
+.feature-inside {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+/*=====================================================
+  FEATURE BLOCK
+======================================================*/
+
+.feature-block {
+  flex: 1 1 25%;
+  padding: 0 25px;
+  text-align: center;
+  border-right: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.feature-block:last-child {
+  border-right: none;
+}
+
+.feature-block-img {
+  margin-bottom: 14px;
+}
+
+.feature-image {
+  width: 60px;
+  height: auto;
+  object-fit: contain;
+}
+
+/*=====================================================
+  FEATURE INFO
+======================================================*/
+
+.feature-info {
+  color: #fff;
+}
+
+.feature-info h3 {
+  margin: 0 0 10px;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.feature-info p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 22px;
+}
+
+/*=====================================================
+  RESPONSIVE
+======================================================*/
+
+@media (max-width: 1024px) {
+  .feature {
+    padding: 55px 0;
+  }
+
+  .feature-block {
+    flex: 1 1 50%;
+    margin-bottom: 35px;
+  }
+
+  .feature-block:nth-child(2) {
+    border-right: none;
+  }
+
+  .feature-block:nth-child(3),
+  .feature-block:nth-child(4) {
+    margin-bottom: 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .feature {
+    padding: 45px 0;
+  }
+
+  .feature-inside {
+    flex-direction: column;
+  }
+
+  .feature-block {
+    flex: 1 1 100%;
+    padding: 0;
+    margin-bottom: 35px;
+    border-right: none;
+  }
+
+  .feature-block:last-child {
+    margin-bottom: 0;
+  }
+
+  .feature-image {
+    width: 54px;
+  }
+
+  .feature-info h3 {
+    font-size: 17px;
+  }
+
+  .feature-info p {
+    font-size: 13px;
+    line-height: 21px;
+  }
+}

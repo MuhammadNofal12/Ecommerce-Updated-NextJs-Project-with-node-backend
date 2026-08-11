@@ -1,0 +1,182 @@
+/*=====================================================
+SHIPPING PROMO
+=====================================================*/
+
+.shipping-promo-section {
+  margin-bottom: 78px;
+}
+
+.shipping-promo {
+  position: relative;
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+.shipping-promo-image {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 10px;
+  transition: transform 0.5s ease;
+}
+
+/*=====================================================
+Hover Effect
+=====================================================*/
+
+.effect-img::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+
+  width: 100%;
+  height: 100%;
+
+  border-top: 50px solid rgba(255, 255, 255, 0.4);
+  border-bottom: 50px solid rgba(255, 255, 255, 0.4);
+
+  opacity: 0;
+  transform: rotate(45deg) scaleY(0);
+  transform-origin: center;
+
+  transition:
+    opacity 0.35s,
+    transform 0.35s;
+
+  pointer-events: none;
+  z-index: 2;
+}
+
+@media (min-width: 1025px) {
+  .effect-img:hover::before {
+    opacity: 1;
+    transform: rotate(45deg) scaleY(4);
+  }
+}
+
+/*=====================================================
+Content
+=====================================================*/
+
+.shipping-promo-content {
+  position: absolute;
+  inset: 0;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  z-index: 3;
+}
+
+@media (min-width: 1025px) {
+  .shipping-promo-content {
+    padding-top: 50px;
+  }
+}
+
+.shipping-promo-content p {
+  color: #fff;
+  font-size: 22px;
+  font-weight: 300;
+  margin-bottom: 12px;
+  text-align: center;
+}
+
+@media (min-width: 480px) {
+  .shipping-promo-content p {
+    font-size: 50px;
+    margin-bottom: 14px;
+  }
+}
+
+.shipping-promo-btn {
+  color: #fff;
+  font-size: 16px;
+  font-weight: 500;
+
+  border-bottom: 1px solid #fff;
+  padding-bottom: 6px;
+
+  transition: all 0.3s ease;
+
+  text-decoration: none;
+}
+
+.shipping-promo-btn:hover {
+  color: #fff;
+  text-decoration: none;
+  opacity: 0.85;
+}
+
+/*=====================================================
+Responsive
+=====================================================*/
+
+@media (max-width: 1200px) {
+  .shipping-promo-section {
+    margin-bottom: 60px;
+  }
+
+  .shipping-promo-content p {
+    font-size: 42px;
+  }
+}
+
+@media (max-width: 991px) {
+  .shipping-promo-section {
+    margin-bottom: 50px;
+  }
+
+  .shipping-promo-content {
+    padding-top: 0;
+  }
+
+  .shipping-promo-content p {
+    font-size: 34px;
+    margin-bottom: 12px;
+  }
+
+  .shipping-promo-btn {
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 767px) {
+  .shipping-promo-section {
+    margin-bottom: 40px;
+  }
+
+  .shipping-promo-content p {
+    font-size: 26px;
+    margin-bottom: 10px;
+  }
+
+  .shipping-promo-btn {
+    font-size: 14px;
+    padding-bottom: 4px;
+  }
+}
+
+@media (max-width: 480px) {
+  .shipping-promo {
+    border-radius: 8px;
+  }
+
+  .shipping-promo-image {
+    border-radius: 8px;
+  }
+
+  .shipping-promo-content p {
+    font-size: 18px;
+    line-height: 1.4;
+    padding: 0 15px;
+    margin-bottom: 8px;
+  }
+
+  .shipping-promo-btn {
+    font-size: 13px;
+  }
+}
